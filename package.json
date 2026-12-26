@@ -34,12 +34,9 @@
   },
   "homepage": "https://github.com/MayamaTakeshi/data-matching#readme",
   "dependencies": {
-    "braces": "^3.0.2",
     "fast-xml-parser": "^5.2.4",
     "lodash": "^4.17.21",
-    "set-value": "^4.0.1",
-    "string-matching": "^1.11.8",
-    "tmpl": "^1.0.5"
+    "string-matching": "^1.11.8"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
